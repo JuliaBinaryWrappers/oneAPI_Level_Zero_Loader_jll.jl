@@ -1,16 +1,16 @@
+version = "1.34.0+0"
 name = "oneAPI_Level_Zero_Loader_jll"
 uuid = "13eca655-d68d-5b81-8367-6d99d727ab01"
-version = "1.32.0+0"
 
 [deps]
-JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
-oneAPI_Level_Zero_Headers_jll = "f4bc562b-d309-54f8-9efb-476e56f0410d"
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
 Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+oneAPI_Level_Zero_Headers_jll = "f4bc562b-d309-54f8-9efb-476e56f0410d"
 
 [compat]
-JLLWrappers = "1.7.0"
-julia = "1.10"
 Libdl = "< 0.0.1, 1"
-oneAPI_Level_Zero_Headers_jll = "=1.17.0"
+julia = "1.10"
+JLLWrappers = "1.7.0"
 Artifacts = "< 0.0.1, 1"
+oneAPI_Level_Zero_Headers_jll = "=1.19.0"

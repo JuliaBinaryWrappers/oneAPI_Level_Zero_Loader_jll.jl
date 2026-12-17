@@ -1,20 +1,20 @@
 [[oneAPI_Level_Zero_Loader]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "269ba29c7af29354fa66990b07c59fc7ddeda845"
+git-tree-sha1 = "52131e735469ede617d96b137b59cb3f6bf235ca"
 libc = "glibc"
 os = "linux"
 
     [[oneAPI_Level_Zero_Loader.download]]
-    sha256 = "3d02a606033a32e5ce502b0e1d8ee94ea8deed6e63ae9632c3c2e077698a7f3b"
-    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Loader_jll.jl/releases/download/oneAPI_Level_Zero_Loader-v1.32.0+0/oneAPI_Level_Zero_Loader.v1.32.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "1f71e75302f96d5edde2a5c9e377b8c508d586fe27a0e7899e6ad9d9d3099204"
+    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Loader_jll.jl/releases/download/oneAPI_Level_Zero_Loader-v1.34.0+0/oneAPI_Level_Zero_Loader.v1.34.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[oneAPI_Level_Zero_Loader]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "dc52407f748f6db1d47ac21e265a508067df6cb8"
+git-tree-sha1 = "a9d60615ac61ab4b0e08678adf0bcb3012c2cc98"
 libc = "musl"
 os = "linux"
 
     [[oneAPI_Level_Zero_Loader.download]]
-    sha256 = "7f969212d8f155e3999a964807c59216dd6a6155efa73486ea857604f43005df"
-    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Loader_jll.jl/releases/download/oneAPI_Level_Zero_Loader-v1.32.0+0/oneAPI_Level_Zero_Loader.v1.32.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "48d501726f8d6cc26ddf02879d5385abed8aa7be4231420be3fb70b7610608c8"
+    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Loader_jll.jl/releases/download/oneAPI_Level_Zero_Loader-v1.34.0+0/oneAPI_Level_Zero_Loader.v1.34.0.x86_64-linux-musl-cxx11.tar.gz"
